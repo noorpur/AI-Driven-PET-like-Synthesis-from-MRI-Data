@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Data and model artifacts
+/data/
+/datasets/
+/outputs/
+/results/
+/models/
+/checkpoints/
+*.nii
+*.nii.gz
+*.h5
+*.keras
+*.ckpt
+*.tfrecord
+*.npz
+*.npy
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

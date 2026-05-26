@@ -1,0 +1,10 @@
+tensorflow>=2.12
+keras>=2.12
+numpy
+matplotlib
+nibabel
+Pillow
+scikit-image
+opencv-python
+jupyter
+notebook
