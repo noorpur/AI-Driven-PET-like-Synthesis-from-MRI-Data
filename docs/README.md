@@ -16,6 +16,3 @@ These notes turn the final-year report into GitHub-friendly documentation. They 
 10. [Limitations and Future Work](chapters/10-limitations-and-future-work.md)
 11. [References](REFERENCES.md)
 
-## Citation style
-
-Inline citations use the same bracketed numbering style as the original report, for example `[3]` for the pix2pix MRI-to-PET prior work and `[24]` for the CERMEP-IDB-MRXFDG dataset paper.
