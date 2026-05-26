@@ -130,3 +130,15 @@ Please see [`docs/REFERENCES.md`](docs/REFERENCES.md) and [`CITATION_NOTES.md`](
 ## License
 
 This project is released under the MIT License. Update the license before publishing if your university, dataset provider, or supervisor requires a different licensing arrangement.
+
+## Output Previews
+
+The Jupyter notebooks are included for reproducibility, but running them requires access to the CERMEP-IDB-MRXFDG dataset. The raw medical imaging dataset is not included in this repository because access should be requested from the dataset authors.
+
+For anyone who wants to view the model outputs without setting up the dataset, I have included PDF previews of the executed notebooks:
+
+- [`notebooks/pix2pix-results-preview.pdf`](notebooks/pix2pix-results-preview.pdf)  
+  Shows Pix2Pix MRI-to-PET-like synthesis outputs.
+
+- [`notebooks/fmisr-results-preview.pdf`](notebooks/fmisr-results-preview.pdf)  
+  Shows FMISR enhancement outputs after Pix2Pix synthesis.
