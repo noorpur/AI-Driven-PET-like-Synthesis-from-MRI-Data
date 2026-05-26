@@ -1,6 +1,6 @@
 # References
 
-This bibliography is adapted from the final year project report. In the chapter notes, bracketed citations such as `[3]` refer to the entries below.
+This bibliography is adapted from my original final year project report. In the chapter notes, bracketed citations such as `[3]` refer to the entries below.
 
 [1] R. Hussein et al., “Brain MRI-to-PET Synthesis using 3D Convolutional Attention Networks,” *arXiv.org*, Nov. 22, 2022. https://arxiv.org/abs/2211.12082
 
